@@ -18,6 +18,7 @@ namespace TestSpace
                 ("Queue & Stack",           QueueStackDemo.Run),
                 ("Tuples",                  TupleDemo.Run),
                 ("Enums",                   EnumDemo.Run),
+                ("Enums Own",               EnumDemoOwn.Run),
                 ("Value types",             ValueTypesDemo.Run),
                 ("Reference types",         ReferenceTypesDemo.Run),
                 ("Value vs reference",      ValueVsReferenceDemo.Run),

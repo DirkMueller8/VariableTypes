@@ -13,7 +13,8 @@ namespace TestSpace.Demos
             string whichTimeOfTheDay = "Morning";
             int which = default;
 
-            Console.WriteLine("An enum is a user-defined integer type, hence a compile-time constant.");
+            Console.WriteLine("An enum is a user-defined special value type, hence a compile-time constant.");
+            Console.WriteLine("It let's me specify a group of named numeric constants");
             Console.WriteLine("An enum is immutable during runtime.");
             Console.WriteLine("The code around an enum is checked by the compiler, which makes it safe to use.");
 
@@ -43,7 +44,7 @@ namespace TestSpace.Demos
             // Successful parsing of an enum:
             Console.WriteLine("Success: " + Enum.Parse<TimeOfDay>("Evening"));
 
-            // Switch case:
+            // Switch statement:
             switch (whichTimeOfTheDay)
             {
                 case "Morning":
@@ -59,11 +60,14 @@ namespace TestSpace.Demos
                     Console.WriteLine("Outside of range");
                     break;
             }
-            Console.WriteLine($"The following value we get: {which}");
+            Console.WriteLine($"The following value we get from the switch case: {which}");
 
             // Switch expression over an enum: each arm is a member of TimeOfDay.
             // The _ arm is the fallback for any value not listed.
             TimeOfDay timeOfDay = TimeOfDay.Morning;
+            System.Console.WriteLine("Time of the day before Switch: " + timeOfDay);
+            
+            // Switch expression:
             string greeting = timeOfDay switch
             {
                 TimeOfDay.Morning => "Good morning",
@@ -80,24 +84,40 @@ namespace TestSpace.Demos
                 Console.WriteLine($"{value} = {(int)value}");
             }
 
-            // [Flags]: values are powers of two, so they combine with | and can be removed with &= ~.
-            Permission p = Permission.Read | Permission.Write;
-            Console.WriteLine($"Combined: {p}");                        // Read, Write
-            Console.WriteLine($"Has Write? {p.HasFlag(Permission.Write)}");
+            Permission1 v = Permission1.None;
+            Permission1 p1 = Permission1.Read | Permission1.Write; // Bitwise OR: 001 and 010 -> 3
 
-            p &= ~Permission.Write;                                     // remove Write
-            Console.WriteLine($"After removing Write: {p}");            // Read
+            // [Flags]: values are powers of two, so they combine with | and can be removed with &= ~.
+            Permission2 p2 = Permission2.Read | Permission2.Write;
+            Console.WriteLine($"None: {v}");                        // Read, Write
+            Console.WriteLine($"p1? {p1}");
+            Console.WriteLine($"Combined Read & Write: {p2}");                        // Read, Write
+            Console.WriteLine($"Has Write? {p2.HasFlag(Permission2.Write)}");
+
+
+            p2 &= ~Permission2.Write;                                     // remove Write
+            Console.WriteLine($"After removing Write: {p2}");            // Read
         }
 
         // Declaring an enum can be done as follows
         // The access modifier comes first followed by the type and name
         public enum TimeOfDay  // if not specified it is of type integer
         { 
-            Morning = 0, Afternoon = 1, Evening = 2 
+            Morning = 0, 
+            Afternoon = 1, 
+            Evening = 2 
+        }
+
+        private enum Permission1
+        {
+            None = 0,
+            Read = 1,
+            Write = 2,
+            Execute = 4
         }
 
         [Flags]
-        private enum Permission
+        private enum Permission2
         {
             None = 0,
             Read = 1,
@@ -112,5 +132,4 @@ namespace TestSpace.Demos
             Blue = 12
         } 
     }
-
 }

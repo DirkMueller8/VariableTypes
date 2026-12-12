@@ -1,0 +1,17 @@
+D:\Repos\GitHub\VariableTypes\Test1\bin\Debug\net10.0\Test1.exe
+D:\Repos\GitHub\VariableTypes\Test1\bin\Debug\net10.0\Test1.deps.json
+D:\Repos\GitHub\VariableTypes\Test1\bin\Debug\net10.0\Test1.runtimeconfig.json
+D:\Repos\GitHub\VariableTypes\Test1\bin\Debug\net10.0\Test1.runtimeconfig.dev.json
+D:\Repos\GitHub\VariableTypes\Test1\bin\Debug\net10.0\Test1.dll
+D:\Repos\GitHub\VariableTypes\Test1\bin\Debug\net10.0\Test1.pdb
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.AssemblyInfoInputs.cache
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.AssemblyInfo.cs
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.csproj.CoreCompileInputs.cache
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.sourcelink.json
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.dll
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\refint\Test1.dll
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.pdb
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.genruntimeconfig.cache
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\ref\Test1.dll
+D:\Repos\GitHub\VariableTypes\Test1\obj\Debug\net10.0\Test1.csproj.Up2Date
